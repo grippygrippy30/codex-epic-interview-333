@@ -1,0 +1,5 @@
+{
+  "name": "Unreal Engine Blog Replica",
+  "description": "A pixel-perfect replica of the Unreal Engine developer interview page using React and Tailwind CSS.",
+  "requestFramePermissions": []
+}
